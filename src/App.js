@@ -160,11 +160,10 @@ export default function MADResearchHub() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          model: "claude-sonnet-4-20250514",
-          max_tokens: 3000,
-          tools: [{ type: "web_search_20250305", name: "web_search" }],
+          model: "claude-opus-4-5",
+          max_tokens: 4000,
           system: RESEARCH_SYSTEM,
-          messages: [{ role: "user", content: `Search for research reports and insights published in 2025 (January 2025 or later) about: "${q}". Focus on Gartner, McKinsey, Forrester, Deloitte Insights, BCG Henderson Institute, Harvard Business Review, MIT Sloan Management Review, Accenture Research. Only include findings with specific statistics or percentages. Reject anything without a concrete data point.` }],
+          messages: [{ role: "user", content: `Based on your training data, provide research reports and insights from 2024-2025 about: "${q}". Focus on findings from Gartner, McKinsey, Forrester, Deloitte Insights, BCG, Harvard Business Review, MIT Sloan Management Review, and Accenture Research. Only include findings with specific statistics or percentages. Return the JSON array as instructed.` }],
         }),
       });
       setStatus("מעבד ממצאים...");
