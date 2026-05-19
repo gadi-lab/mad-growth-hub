@@ -160,8 +160,8 @@ export default function MADResearchHub() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          model: "claude-opus-4-5",
-          max_tokens: 4000,
+          model: "claude-3-5-haiku-20241022",
+          max_tokens: 3000,
           system: RESEARCH_SYSTEM,
           messages: [{ role: "user", content: `Based on your training data, provide research reports and insights from 2024-2025 about: "${q}". Focus on findings from Gartner, McKinsey, Forrester, Deloitte Insights, BCG, Harvard Business Review, MIT Sloan Management Review, and Accenture Research. Only include findings with specific statistics or percentages. Return the JSON array as instructed.` }],
         }),
